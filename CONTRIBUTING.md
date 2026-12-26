@@ -6,7 +6,7 @@ English: [Adding or updating a service](#english)
 
 ## 条件
 
-プルリクエストには、次の2つのURLを記載してください。どちらも内容を確認してからマージします。
+PRには、次の2つのURLを記載してください。どちらも内容を確認してからマージします。
 
 1. **MCPNaviの掲載ページのURL**。未掲載のサービスは、先に[掲載依頼フォーム](https://mcpnavi.jp/forms/listing-request/)から依頼してください。
 2. **MCPNaviへのリンクがあるページのURL**。提供元のサイトから、MCPNaviの掲載ページへリンクしてください。掲載バッジと文字リンクのどちらでもかまいません。
@@ -32,7 +32,11 @@ English: [Adding or updating a service](#english)
 
 1. リポジトリをフォークし、ブランチを作成します。
 2. `README.md`を編集します。
-3. プルリクエストを作成し、テンプレートの項目を記入します。
+3. PRを作成し、テンプレートの項目を記入します。
+
+## ライセンス
+
+この一覧は[CC BY 4.0](LICENSE)で公開しています。利用するときは、「MCPNavi」または「mcpnavi.jp」の名前と、このリポジトリへのリンクを記載してください。PRの内容も、同じライセンスで公開します。
 
 ## <a name="english"></a>Adding or Updating a Service (English)
 
@@ -67,3 +71,7 @@ Write one service on one line in `README.md`:
 1. Fork the repository and create a branch.
 2. Edit `README.md`.
 3. Open a pull request and fill in the template.
+
+### License
+
+This list is published under [CC BY 4.0](LICENSE). When you reuse it, credit "MCPNavi" or "mcpnavi.jp" and link to this repository. Contributions are published under the same license.

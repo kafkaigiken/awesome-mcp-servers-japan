@@ -6,7 +6,7 @@ MCP（Model Context Protocol）は、ChatGPTやClaudeなどのAIエージェン�
 
 国内法人があるサービス、または日本語ドキュメントがあるサービスを先頭にまとめ、そのほかのサービスを続けて掲載しています。仕様や料金は変わることがあるため、導入する前に公式サイトで最新の情報を確認してください。
 
-サービスの追加や更新は、プルリクエストで受け付けています。書き方と条件は[CONTRIBUTING.md](CONTRIBUTING.md)に記載しています。
+サービスの追加や更新は、PRで受け付けています。書き方と条件は[CONTRIBUTING.md](CONTRIBUTING.md)に記載しています。
 
 English: [About this list](#english)
 
