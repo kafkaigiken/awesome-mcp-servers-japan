@@ -1,0 +1,33 @@
+name: Check submission
+
+# pull_request_target gives this workflow write permission, also for a PR from a fork.
+# The checkout step takes the base branch. Never check out or run the code of the PR here.
+on:
+  pull_request_target:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: check-submission-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check-submission:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the base branch
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check the PR
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const checkSubmission = require('./.github/scripts/check-submission.js');
+            await checkSubmission({ github, context });
