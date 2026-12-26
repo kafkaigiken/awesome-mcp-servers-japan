@@ -11,6 +11,8 @@ PRには、次の2つのURLを記載してください。どちらも内容を�
 1. **MCPNaviの掲載ページのURL**。未掲載のサービスは、先に[掲載依頼フォーム](https://mcpnavi.jp/forms/listing-request/)から依頼してください。
 2. **MCPNaviへのリンクがあるページのURL**。提供元のサイトから、MCPNaviの掲載ページへリンクしてください。掲載バッジと文字リンクのどちらでもかまいません。GitHubのREADMEや、MCPNaviの掲載ページ自体は対象外です。
 
+MCPNaviへの掲載にリンクは必要ありません。この一覧にも載せたい場合に、mcpnavi.jpの運営を応援する方法としてお願いしています。
+
 ## 書き方
 
 `README.md`に、1つのサービスを1行で書きます。
@@ -48,6 +50,8 @@ Include these two URLs in the pull request. We check both before we merge.
 
 1. **The URL of your listing on MCPNavi.** If the service has no listing yet, first send the [listing request form](https://mcpnavi.jp/forms/en/listing-request/).
 2. **The URL of the page that links to MCPNavi.** This is a page on the provider's own site that links to your MCPNavi listing. Use the listing badge or a text link. A GitHub README or the MCPNavi listing itself does not count.
+
+A listing on MCPNavi does not need a link. If you also want to be in this list, we ask for a link as a way to support mcpnavi.jp.
 
 ### Entry format
 
