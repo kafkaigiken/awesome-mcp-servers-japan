@@ -163,7 +163,7 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Oracle MCP Servers（OCI）](https://www.oracle.com/mcp/) - Oracle Cloud Infrastructure（OCI）の各サービスを AI エージェントから扱う Oracle の公式サーバー群。
 - [Platio MCPサーバー機能](https://plat.io/ja/posts/feature_mcp_server) - 業務アプリ作成サービス Platio のミニアプリに蓄積したレコードを AI エージェントから検索、集計し、設定によっては登録や更新もする公式リモートサーバー。
 - [ScalarDB MCP Server](https://github.com/scalar-labs/scalardb-mcp-server) - ScalarDB で束ねた複数のデータベースのデータを AI エージェントから SQL や CRUD 操作で検索、更新する公式ローカルサーバー。
-- [Snowflake MCP](https://github.com/Snowflake-Labs/mcp) - Snowflake のオブジェクトを調べ、SQL を実行するサーバー。
+- [Snowflake MCP サーバー](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp) - Snowflake のデータを AI エージェントから検索、分析する、Snowflake が運用する公式サーバー。
 - [SQL MCP Server](https://learn.microsoft.com/azure/data-api-builder/mcp/) - Data API builder で SQL データベースのテーブルを AI エージェントに公開し、読み書きさせる Microsoft のサーバー。
 - [tsurugi-mcp-server](https://www.tsurugidb.com/) - オープンソースのリレーショナルデータベース劔（Tsurugi）のテーブル一覧、テーブル定義の取得、SQL の実行を AI エージェントから行う公式サーバー。
 - [サスケWorks AIコネクター](https://works.saaske.com/) - サスケWorks で作ったアプリのレコードを AI エージェントから検索、登録、分析するリモートサーバー。
@@ -178,14 +178,13 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Azure MCP Server](https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server) - Azure のリソース、ストレージ、監視などを扱う Microsoft のサーバー群。
 - [Azure Resource Manager MCP Server](https://learn.microsoft.com/azure/azure-resource-manager/management/azure-resource-manager-mcp-overview) - Azure Resource Graph で Azure のリソースを調べ、ARM テンプレートのデプロイを扱う Microsoft のリモートサーバー。
 - [Cloudflare Documentation MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) - Cloudflare の公式ドキュメントを検索するリモートサーバー。
-- [Cloudflare MCP Servers](https://github.com/cloudflare/mcp-server-cloudflare) - Cloudflare のドキュメント検索、サンドボックス環境、Web ページ取得などを扱うサーバー群。
+- [Cloudflare MCP サーバー](https://github.com/cloudflare/mcp) - DNS や Workers など、Cloudflare の API 全体を AI エージェントから操作する公式リモートサーバー。
 - [ConoHa VPS MCPサーバー（リモート版）](https://vps.conoha.jp/function/remote-mcp/) - ConoHa VPS のサーバーの作成、起動、停止、削除、リサイズ、セキュリティグループの設定などを AI エージェントから行う公式リモートサーバー。
 - [Foundry MCP Server](https://learn.microsoft.com/azure/ai-foundry/mcp/get-started?view=foundry&tabs=user) - Microsoft Foundry のモデル、ナレッジ、評価などのツールを AI エージェントから使う Microsoft のリモートサーバー。
 - [fugaku-mcp](https://www.r-ccs.riken.jp/) - スーパーコンピュータ「富岳」へのジョブ投入、状態の確認、ファイル転送を AI エージェントから行うローカルサーバー。
 - [gcloud MCP Server](https://github.com/googleapis/gcloud-mcp) - gcloud CLI を通じて Google Cloud を自然言語で操作する Google の公式ローカルサーバー。
 - [Heroku MCP server](https://www.heroku.com/) - Heroku のアプリ、dyno、アドオン、パイプライン、Postgres を AI エージェントから扱う公式サーバー。
 - [JANCTION Render](https://render.janction.jp/ja) - Blender のファイル、bpy スクリプト、glTF・FBX・USD などの 3D ファイルを AI エージェントから東京のクラウド GPU でレンダリングし、画像や MP4 を返す公式リモートサーバー。
-- [Japan Legal MCP Server](https://github.com/omusubiman5/japan-legal-mcp-server) - 日本の法律、判例、労災認定基準のデータベースを検索するサーバー。
 - [kintone OAuth MCP (Cloudflare)](https://deepwiki.com/r3-yamauchi/kintone-oauth-mcp-server-cfw) - Cloudflare Workers 上で動き、OAuth で kintone に接続する非公式サーバー。
 - [Kubernetes MCP Server](https://github.com/containers/kubernetes-mcp-server) - Kubernetes と OpenShift のリソースを操作するサーバー。
 - [Microsoft Fabric MCP Server](https://learn.microsoft.com/fabric/) - Microsoft Fabric の公開 API、アイテム定義、ベストプラクティスを AI エージェントに渡し、Fabric のリソースも操作できる Microsoft の公式ローカルサーバー。
@@ -202,7 +201,7 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Amenbo](https://www.npmjs.com/package/amenbo) - 日本語の Web を低負荷で、トークンを節約して収集するサーバー。
 - [Brave Search MCP Server](https://brave.com/search/api/) - Brave Search API による Web、ローカル、画像、動画、ニュース検索を提供する公式サーバー。
 - [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) - Brave Search API による Web、ローカル、画像、動画、ニュース検索を提供する公式サーバー。
-- [Dropbox Dash MCP サーバー](https://dash.dropbox.com/) - Dropbox Dash で社内のコンテンツを検索し、文書を読む操作を AI エージェントから行う Dropbox の公式リモートサーバー。
+- [Dropbox Dash MCP サーバー](https://dash.dropbox.com/) - Dropbox Dash で社内のコンテンツを検索し、文書を読む操作を AI エージェントから行う Dropbox の公式リモートサーバー。Dropbox Dash は 2027年2月12日に提供を終了する。
 - [Fetch MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - 指定した URL を取得し、Markdown に変換して返す参照実装。
 - [HERP Career MCP](https://herp.careers/) - HERP Career の求人を AI エージェントから検索し、自分のプロフィールを取得、更新する公式ローカルサーバー。
 - [HProxy MCP](https://hproxy.jp/) - 無料プロキシの一覧の取得、プロキシの動作確認、IP アドレスの所在地とネットワークの検索を AI エージェントから行うリモートサーバー。
@@ -212,8 +211,8 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [NEWT MCP](https://newt.net/) - 旅行アプリ NEWT のツアー、ホテル、目的地、空港を AI エージェントから検索し、料金や在庫、詳細を確認できる公式リモートサーバー。
 - [Norikae MCP](https://github.com/tysonwu/norikae-mcp) - Yahoo! 乗換案内を使った日本語の経路検索サーバー。
 - [Yahoo Furigana MCP](http://analekt.github.io/) - Yahoo! JAPAN のふりがな API を使うサーバー。
-- [Yahoo Japan Search MCP](https://github.com/mouseos/Yahoo-Japan-Search-MCP) - Yahoo! JAPAN の Web、画像、動画、ニュース、リアルタイム投稿、知恵袋を検索するサーバー。
 - [YURAGI Travel Booking MCP](https://www.yuragitravel.com/) - 訪日旅行サービス YURAGI のガイド付きツアーを AI エージェントから検索し、詳細と空き状況を読み取る公式リモートサーバー。
+- [ZeroSearch MCP](https://github.com/mouseos/ZeroSearch_MCP) - Yahoo! JAPAN、Bing、Baidu、Naver などの Web 検索と、楽天市場やメルカリなどの商品検索を 1 つにまとめたサーバー。
 - [カーリル for AI](https://calil.jp/ai/) - 全国 10,000 館以上の図書館の蔵書を AI エージェントから検索し、どの図書館に本があるかを確認できる公式リモートサーバー。
 - [ヨミタス](https://www.yomitasu.jp/) - ヨミタスに登録されたサイトの公開ページを AI エージェントから検索して読む公式リモートサーバー。
 - [ラッコM&A MCP](https://rakkoma.com/) - サイト売買のラッコM&A に掲載された売却案件を AI エージェントから探し、詳しく見て、比べる公式リモートサーバー。
@@ -316,7 +315,7 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Memory MCP Server](https://modelcontextprotocol.io) - ナレッジグラフ形式でエージェントの記憶を保存する参照実装。
 - [Mori MCP](https://mori.to/) - 録音デバイスとアプリ Mori Journaling AI に記録したセッション、デイリージャーナル、文字起こし、チェックインを AI エージェントから検索、取得する公式リモートサーバー。
 - [NotePM AIコネクタ（MCP）](https://notepm.jp/) - NotePM のページ、ノート、フォルダ、コメントを AI エージェントから検索、参照、作成、更新する公式リモートサーバー。
-- [Notion MCP](https://github.com/makenotion/notion-mcp-server) - Notion のページ、データベース、コメントを扱う公式サーバー。
+- [Notion MCP](https://developers.notion.com/docs/mcp) - Notion のページ、データベース、コメントを AI エージェントから扱う公式リモートサーバー。
 - [official.tokyo.jp MCP](https://official.tokyo.jp/) - 東京に住む外国人向けの行政手続き、区の情報、用語集、緊急連絡先をまとめた official.tokyo.jp のデータを AI エージェントから読み取る公式サーバー。
 - [open-zeimu MCP](https://github.com/zeimu-ai/open-zeimu-mcp) - 法令、通達、タックスアンサー、質疑応答事例など、税務の一次資料をまとめて検索するサーバー。
 - [OpenFisca Japan MCP](https://github.com/project-inclusive/OpenFisca-Japan-MCP) - 日本の税と社会保障のシミュレーション (OpenFisca-Japan) をツールとして提供するサーバー。
@@ -344,7 +343,7 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 ### <a name="japan-browser-automation"></a>ブラウザ自動化
 
 - [Playwright MCP](https://www.npmjs.com/package/@playwright/mcp) - Playwright でブラウザを操作する Microsoft のサーバー。
-- [Waylume MCP](https://waylume.app/) - 操作ナビ Waylume の拡張機能に保存した操作手順を AI エージェントから一覧、検索、取得する公式リモートサーバー。
+- [Waylume MCP](https://waylume.app/) - 操作ナビ Waylume の拡張機能に保存した操作手順を AI エージェントから一覧、検索、取得する公式リモートサーバー。Waylume は新規登録の受付を止めていて、サービスを終了する予定。
 
 ### <a name="japan-observability"></a>監視・可観測性
 
@@ -352,7 +351,7 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Mackerel MCP Server](https://mackerel.io/) - 監視サービス Mackerel のアラート、ホストのメトリック、ログ、トレースなどを AI エージェントから参照する公式サーバー。
 - [Microsoft Sentinel MCP（データ探索）](https://learn.microsoft.com/azure/sentinel/datalake/sentinel-mcp-data-exploration-tool) - Microsoft Sentinel のデータレイクからテーブルを探し、自然言語でデータを取り出すツール群を AI エージェントに渡す Microsoft のリモートサーバー。
 - [New Relic MCP](https://docs.newrelic.com/docs/agentic-ai/mcp/overview) - New Relic のデータに NRQL で問い合わせ、アラートやトレースを調べるための公式リモートサーバー。
-- [PagerDuty MCP Server](https://github.com/PagerDuty/pagerduty-mcp-server) - PagerDuty のインシデントとオンコールを扱う公式サーバー。
+- [PagerDuty MCP Server](https://support.pagerduty.com/main/docs/pagerduty-mcp-server) - PagerDuty のインシデントとオンコールを AI エージェントから扱う公式リモートサーバー。
 - [SISA MCP Server](https://sisa.jp/) - 現場のアラート対応アプリ SISA のインシデントや傾向分析を AI エージェントから読み、インシデントの起票やコメント、保守予定の登録もでき、External API の仕様も参照できる公式リモートサーバー。
 
 ### <a name="japan-security"></a>セキュリティ
@@ -474,7 +473,6 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Japan Business Tools](https://biz.ossalt.jp/) - 日本の祝日、営業日の計算、和暦の変換、郵便番号と住所の正規化、法人番号の検索を AI エージェントから使えるリモートサーバー。
 - [Japan Data MCP](https://datapopcorn.jp/japan-data-mcp/) - e-Stat 統計、法人番号 Web-API、不動産情報ライブラリ API を 1 つに統合したサーバー。
 - [Japan Fuel Price MCP](https://github.com/atushi1841/japan-fuel-price-mcp) - 経済産業省資源エネルギー庁のガソリン、軽油、灯油の小売価格を返すサーバー。
-- [Japan Real Estate Intel MCP](https://github.com/sugukurukabe/japan-real-estate-intel-mcp) - 日本の不動産投資、仲介、開発向けに、地価、人流、災害リスク、交通、商業施設、医療を横断分析するサーバー。
 - [jgrants MCP](https://tachibanayu24.com) - 日本の補助金情報を検索するサーバー。
 - [Kokkai MCP Server](https://github.com/analekt/kokkai-mcp-server) - 帝国議会と国会の会議録を検索するサーバー。
 - [Kollus MCP](https://catenoid.jp/service/kollus/) - 動画配信プラットフォーム Kollus の VOD コンテンツと統計を AI エージェントから照会し、ドキュメント・API 仕様・サンプルコードを検索できる公式リモートサーバー。
@@ -580,7 +578,6 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Contentful MCP Server](https://github.com/contentful/contentful-mcp-server) - Contentful の Content Management API を通して、エントリー、アセット、コンテンツタイプなどを AI エージェントから操作する公式ローカルサーバー。
 - [Convex MCP Server](https://docs.convex.dev/ai/convex-mcp-server) - Convex のテーブル、関数、ログを AI エージェントから扱う Convex の公式ローカルサーバー。
 - [DBHub](https://dbhub.ai/) - PostgreSQL、MySQL、SQL Server、Oracle、SQLite などのデータベースに 1 つのサーバーで接続し、SQL の実行やスキーマの検索を AI エージェントから行うローカルサーバー。
-- [EDINET MCP (reanimatedead)](https://github.com/reanimatedead/edinet-mcp) - 上場約 3,600 社の財務諸表を英語に正規化して返すサーバー。
 - [Expo MCP](https://expo.dev/) - Expo のドキュメント、EAS のビルドとワークフロー、ストアのフィードバック、クラウドシミュレーターを AI エージェントから扱う公式リモートサーバー。
 - [FastAPI MCP](https://fastapi-mcp.tadata.com/) - FastAPI のエンドポイントをそのまま MCP ツールとして公開するライブラリ。
 - [Figma Context MCP](https://www.framelink.ai/) - Figma のレイアウト情報をコーディングエージェントに渡すサーバー。
@@ -644,14 +641,14 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Supabase MCP Server](https://supabase.com/mcp) - Supabase のプロジェクト、テーブル、SQL、Edge Functions を扱う公式サーバー。
 - [TabeData MCP](https://marselbait.me) - コンビニ、外食、食品の栄養情報を日本語と英語の両方で返すサーバー。
 - [Turso MCP](https://github.com/tursodatabase/turso-mcp) - Turso Cloud のデータベースを AI エージェントから扱う Turso のホスト型リモートサーバー。
-- [Upstash MCP](https://upstash.com/docs/agent-resources/mcp) - Upstash の Redis、QStash、Workflow、Vector、Search などを AI エージェントから管理する Upstash の公式サーバー。
+- [Upstash MCP](https://upstash.com/docs/agent-resources/mcp) - Upstash の Redis、QStash、Workflow、Vector、Search などを AI エージェントから管理する Upstash の公式リモートサーバー。
 - [Weaviate MCP server](https://docs.weaviate.io/weaviate/configuration/mcp-server) - Weaviate に組み込まれた MCP サーバーで、スキーマの確認、ベクトル検索やハイブリッド検索、オブジェクトの変更を AI エージェントから行う。
 
 ### <a name="others-cloud"></a>クラウド基盤
 
 - [DigitalOcean MCP](https://www.digitalocean.com/) - DigitalOcean の App Platform、Droplet、Kubernetes、データベースなどを AI エージェントから扱う公式サーバー。
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - コンテナで MCP サーバーを実行・管理する Docker のゲートウェイ。
-- [Fly.io MCP server (flyctl)](https://fly.io/) - Fly.io のアプリ、Machines、ボリューム、シークレット、ログを AI エージェントから扱う公式サーバー。
+- [Fly.io MCP サーバー](https://fly.io/) - Fly.io のアプリ、Managed Postgres、Sprites を AI エージェントから扱う公式リモートサーバー。
 - [MCP Server Kubernetes (Flux159)](https://github.com/Flux159/mcp-server-kubernetes) - kubeconfig を読み込んで Kubernetes クラスターに接続し、リソースの参照と管理を AI エージェントから行うコミュニティ製サーバー。
 - [Netlify MCP server](https://www.netlify.com/) - Netlify のプロジェクト作成、デプロイ、設定を Netlify CLI を通じて AI エージェントから扱う公式サーバー。
 - [Railway MCP server](https://railway.com/) - Railway のプロジェクト、デプロイ、データベース、オブザーバビリティを AI エージェントから扱う公式サーバー。
@@ -693,7 +690,6 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Asana MCP Server](https://github.com/cristip73/mcp-server-asana) - Asana のタスク、プロジェクト、チームを扱うサーバー。
 - [I Hate Licking Envelopes](https://ihatelickingenvelopes.com/) - AI エージェントが書いた手紙を印刷し、米国の郵便（USPS）で送るリモートサーバー。
 - [Intercom MCP サーバー](https://www.intercom.com/) - Intercom の会話、連絡先、会社、ヘルプセンター記事を AI エージェントから扱う Intercom の公式リモートサーバー。
-- [japan-mcp-servers](https://marselbait.me) - LINE、楽天ウェブサービス、freee 会計のサーバーを 1 つのリポジトリにまとめたもの。
 - [Klaviyo MCP Server](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server) - Klaviyo のキャンペーン、フロー、レポートを AI エージェントから扱う公式サーバー。
 - [LinkedIn MCP Server](https://github.com/stickerdaniel/linkedin-mcp-server) - 自分の LinkedIn アカウントでログインしたブラウザーを使い、プロフィール、求人、メッセージなどを AI エージェントから扱うコミュニティ製サーバー。
 - [Peeve](https://peeve.ai/) - AI カスタマーサポートサービス Peeve のワークスペースを AI エージェントから操作する公式リモートサーバー。
@@ -765,7 +761,7 @@ To add or update a service, open a pull request. See [CONTRIBUTING.md](CONTRIBUT
 - [Japan Food Safety MCP](https://github.com/haraita365/japan-food-safety-mcp) - 厚生労働省の食品添加物と残留農薬基準を返す、日本市場向けのサーバー。
 - [Japan UX MCP](https://www.npmjs.com/package/japan-ux-mcp) - 日本語サイトのフォーム、タイポグラフィ、レイアウト、信頼表示、敬語、季節表現を生成、監査するサーバー。
 - [Okta MCP Server](https://developer.okta.com/blog/2025/09/22/okta-mcp-server) - Okta 組織のユーザー、グループ、アプリケーション、ポリシーなどを AI エージェントから管理するためのローカルサーバー。
-- [Semgrep MCP](https://mcp.semgrep.ai) - Semgrep の静的解析をエージェントから実行する公式サーバー。
+- [Semgrep MCP](https://mcp.semgrep.ai) - Semgrep の静的解析を AI エージェントから実行する公式サーバー。
 - [Vault MCP Server](https://github.com/hashicorp/vault-mcp-server) - HashiCorp Vault のマウントと KV シークレットを AI エージェントから作成、参照、削除するためのローカルサーバー。
 - [ドメイン番人 MCP](https://domain-bannin.jp/) - 公開ドメインの SPF / DKIM / DMARC、SSL 証明書、DNS、登録情報などの設定を、公開情報だけで AI エージェントから調べる公式リモートサーバー。
 
